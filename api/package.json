@@ -1,0 +1,1 @@
+{"description":"Demo API for the dashboard portal. Zero dependencies.","engines":{"node":">=22"},"license":"MIT","name":"dashboard-portal-api","scripts":{"start":"node server.ts"},"type":"module","version":"1.0.0"}
